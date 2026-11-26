@@ -2,8 +2,10 @@
 
 from .account import Account
 from .audit import Audit
+from .bench import BenchHandover, BenchSchedule, BenchStart
 from .dataset import Dataset
 from .review import Review
 from .run import Run
 
-__all__ = ['Account', 'Audit', 'Dataset', 'Review', 'Run']
+__all__ = ['Account', 'Audit', 'BenchHandover', 'BenchSchedule', 'BenchStart',
+           'Dataset', 'Review', 'Run']
